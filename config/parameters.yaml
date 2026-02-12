@@ -1,0 +1,13 @@
+n_tasks: 20
+alpha: 0.05
+simulations: 5000
+
+groups:
+  low_time_pressure:
+    alpha: 6
+    beta: 2
+  high_time_pressure:
+    alpha: 6
+    beta: 2
+
+sample_sizes: [100, 120, 128, 150]
